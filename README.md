@@ -1,10 +1,10 @@
 # 用户管理系统（JavaWeb 实训项目）
 
-《JavaWeb应用开发》课程实训项目 —— 基于 **JSP + jQuery(Ajax) + Servlet + JDBC + MySQL** 的用户管理系统。
+《JavaWeb应用开发》课程实训项目 —— 基于 **JSP + jQuery(Ajax) + Servlet + JDBC + MySQL** 的用户管理系统
 
 - 姓名：蒲正艺
 - 学号：25030325
-- 班级：软件技术
+- 班级：软件技术2502
 
 ## 功能清单
 
