@@ -18,10 +18,7 @@
 | 编码过滤器 | `EncodingFilter` 拦截所有请求，统一 UTF-8，防止中文乱码 |
 | 登录拦截过滤器 | `LoginFilter` 拦截 `index.jsp`、`/userList`、`/logout`，未登录访问页面会跳回登录页，访问接口返回 JSON 提示 |
 
-所有后端接口统一返回 JSON：成功 `{"code":1,"msg":"..."}`，失败 `{"code":0,"msg":"..."}`。
-
 ## 技术栈
-
 - JDK 21、Tomcat 9（`javax.servlet` 4.0）、Maven（war 包）
 - JSP、jQuery 3.7.1（本地文件，不用 CDN）、Ajax
 - Servlet、Filter、JDBC（`PreparedStatement` 防 SQL 注入）、fastjson
